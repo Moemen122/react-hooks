@@ -1,0 +1,21 @@
+.filter-container {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.filter-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: #3498db;
+}
